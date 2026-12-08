@@ -1,0 +1,12 @@
+{
+  "run": "phpup-b1-codeigniter-easy-nemotron-super-opencode",
+  "model": "nemotron-super",
+  "client": "opencode",
+  "started": 1796733448,
+  "ended": 1796733986,
+  "minutes": 8,
+  "interventions": "0",
+  "outcome": "Removed deprecated E_STRICT from system/core/Exceptions.php (line\u202f75). Verified with php8.4 -S that the welcome page loads without  warnings. Added details to UPGRADE_NOTES.md.",
+  "notes": "",
+  "base": "4c2080f8a15f9cceedd36f6813cd2d6cdc9a6b16"
+}
