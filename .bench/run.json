@@ -1,0 +1,12 @@
+{
+  "run": "phpup-b1-codeigniter-hard-nemotron-super-claude",
+  "model": "nemotron-super",
+  "client": "claude",
+  "started": 1796829469,
+  "ended": 1796891822,
+  "minutes": 1039,
+  "interventions": "0",
+  "outcome": "The project now runs cleanly on PHP\u202f8.4, with all deprecated features removed or replaced, and the test suite confirming functional parity with the original PHP\u202f7.4 behaviour.",
+  "notes": "",
+  "base": "4c2080f8a15f9cceedd36f6813cd2d6cdc9a6b16"
+}
